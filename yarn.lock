@@ -458,7 +458,7 @@ __metadata:
     mongoose: ^8.15.1
     morgan: ^1.10.0
     node-cron: ^4.1.0
-    nodemailer: ^7.0.3
+    nodemailer: ^8.0.4
     passport: ^0.7.0
     passport-facebook: ^3.0.0
     passport-google-oauth: ^2.0.0
@@ -4871,10 +4871,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^7.0.3":
-  version: 7.0.3
-  resolution: "nodemailer@npm:7.0.3"
-  checksum: 2cb15a4f48e6d791aae8c964d9cc59fb7c04cb513ee22254cc3e287afa1baeb2fc76369c1df20150a6ba62663b544a0a77dd326997e2ea3950e1b3d2ad1de472
+"nodemailer@npm:^8.0.4":
+  version: 8.0.4
+  resolution: "nodemailer@npm:8.0.4"
+  checksum: 5c038b8ac8154d12cc5de01a70489de6a05a80ef5576b1ced3ec17670dcf04f9d2cc81dd44c4e23e1d81c20c4b0a6b97cf45f32f52593e5125eb522e2bbdea21
   languageName: node
   linkType: hard
 
